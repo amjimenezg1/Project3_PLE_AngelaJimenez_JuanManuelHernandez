@@ -1,0 +1,9 @@
+defmodule TestModule3
+
+  defspace Reals end
+
+  defvar x : Integers end
+
+  defrule (plus x x) -> (plus x x) end
+
+end

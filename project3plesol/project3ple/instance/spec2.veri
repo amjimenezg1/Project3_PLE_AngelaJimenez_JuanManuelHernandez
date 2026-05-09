@@ -1,0 +1,14 @@
+defmodule TestModule2
+
+  defspace Reals end
+  defspace Integers < Reals end
+
+  defvar x : Int = 42, y : Bool = true, z : Integers end
+
+  defoperator plus : Reals -> Reals -> Reals end
+
+  defexpression x + x end
+
+  defrule (plus x z) -> (plus z x) end
+
+end
